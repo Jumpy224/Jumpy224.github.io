@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Logan Terry | Security research</title>
+<meta name="description" content="Logan Terry (Jumpy224): independent security research, published work and qualifications.">
+<style>
+:root { color-scheme: light dark; --bg: #fbfbf9; --fg: #1c1e21; --dim: #5b6168; --line: #dcddd8; --link: #0b5cad; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #131517; --fg: #e6e7e8; --dim: #a0a6ad; --line: #2e3236; --link: #7db7f5; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 system-ui, sans-serif; }
+main { max-width: 42rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 .25rem; }
+h2 { font-size: 1.15rem; margin: 2.5rem 0 .75rem; padding-top: 1.25rem; border-top: 1px solid var(--line); }
+h3 { font-size: 1.05rem; margin: 0 0 .25rem; }
+p { margin: 0 0 .9rem; }
+ul { margin: 0 0 .9rem; padding-left: 1.2rem; }
+li { margin-bottom: .35rem; }
+a { color: var(--link); }
+.dim { color: var(--dim); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Logan Terry</h1>
+  <p class="dim">Independent security researcher, UK. <a href="https://github.com/Jumpy224" rel="me">Jumpy224 on GitHub</a></p>
+  <p>I research access control, RFID and network security. I test only what I own or have permission to test, and I report what I find.</p>
+
+  <h2>Published research</h2>
+  <h3><a href="https://github.com/Jumpy224/mifare-classic-access-audit">MIFARE Classic 1K access card audit</a></h3>
+  <p class="dim">May to June 2026. Flipper Zero, Proxmark3.</p>
+  <p>Two assessments of my own access card, the second carried out with written authorisation.</p>
+  <ul>
+    <li>Found factory default keys in every sector, a card chip with published weaknesses, and signs that the system authenticates on card UID alone.</li>
+    <li>Cloned my own card in under two minutes to show the impact.</li>
+    <li>Reported the findings to the organisation, which acknowledged them, then sent an updated report after the second assessment.</li>
+    <li>Recommended a move to modern cards and readers, with a short-term mitigation.</li>
+  </ul>
+  <p>The organisation is not named because the issue had not been fixed when the report was published.</p>
+
+  <h2>Tools</h2>
+  <p>Linux, Python, Nmap, Gobuster, ffuf, Proxmark3, Flipper Zero.</p>
+
+  <h2>Qualifications</h2>
+  <ul>
+    <li>Highfield Level 2 Award for CCTV Operators (Public Space Surveillance), 2026</li>
+    <li>Working towards eJPT and CompTIA PenTest+</li>
+  </ul>
+</main>
+</body>
+</html>
